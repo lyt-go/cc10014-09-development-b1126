@@ -10,6 +10,7 @@ from app.services.work_sequence import WorkSequenceService
 from app.services.quality_inspect import QualityInspectService
 from app.services.historical_drawing import HistoricalDrawingService
 from app.services.component_registry import ComponentRegistryService
+from app.services.component_supplement import ComponentSupplementService
 from app.services.env_monitor import EnvMonitorService
 from app.services.restoration_log import RestorationLogService
 from app.services.acceptance_record import AcceptanceRecordService
@@ -30,6 +31,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "quality_inspect": QualityInspectService(),
     "historical_drawing": HistoricalDrawingService(),
     "component_registry": ComponentRegistryService(),
+    "component_supplement": ComponentSupplementService(),
     "env_monitor": EnvMonitorService(),
     "restoration_log": RestorationLogService(),
     "acceptance_record": AcceptanceRecordService(),

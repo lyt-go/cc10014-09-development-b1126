@@ -219,6 +219,9 @@ def dependency_graph() -> dict[str, Any]:
         {"from": "construction_schedule", "to": "completion_summary", "label": "全部排期完成==竣工"},
         {"from": "material_verify", "to": "work_sequence", "label": "材料签认解锁工序"},
         {"from": "restoration_log", "to": "work_sequence", "label": "全部日志归档==完成"},
+        {"from": "building_survey", "to": "component_supplement", "label": "来源勘查触发待补证"},
+        {"from": "component_supplement", "to": "component_registry", "label": "补证审批通过完成正式登记"},
+        {"from": "historical_drawing", "to": "component_supplement", "label": "图纸附件支撑补证入档"},
 
     ]
     return graph

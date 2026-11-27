@@ -11,7 +11,8 @@
 .
 ├── frontend/                 Vue 3 + Vite + TypeScript 前端
 │   ├── src/views/WorkbenchView.vue|tsx  全部模块共享工作台
-│   ├── src/data/modules.ts              18个业务模块配置
+│   ├── src/data/modules.ts              19个业务模块配置
+│   ├── src/domain/component_supplement.ts  待补证前端领域规则
 │   ├── src/api/              统一请求封装
 │   └── vite.config.ts        dev server 配置（open: false）
 ├── backend/                  FastAPI（Python） 后端
@@ -58,6 +59,7 @@ npm run dev
 | 质量检查 | `quality_inspect` | 检查记录 | 检查工序、检查项目、技术标准 |
 | 历史图纸 | `historical_drawing` | 历史图纸 | 图纸编号、绘制年代、绘制内容 |
 | 构件登记 | `component_registry` | 构件档案 | 构件名称、所属建筑、材质类型 |
+| 构件补证 | `component_supplement` | 构件补证单 | 补证单号、来源勘查、构件部位、图纸编号、附件版次 |
 | 环境监测 | `env_monitor` | 监测数据 | 监测位置、温度读数、湿度读数 |
 | 修缮日志 | `restoration_log` | 施工日志 | 施工日期、对应工序、施工内容 |
 | 验收记录 | `acceptance_record` | 验收报告 | 验收工序、验收标准、验收结论 |
